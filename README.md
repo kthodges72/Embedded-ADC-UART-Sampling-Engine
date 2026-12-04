@@ -8,17 +8,12 @@ The final project samples an analog audio signal passed through a (hardware-impl
 <img width="2400" height="1254" alt="LinkedIn thumbnail 1200x627@2x" src="https://github.com/user-attachments/assets/c3c60645-b900-4184-9f4f-1f5ddda3ce57" />
 
 
-
+<br>
+<br>
 (Edit: This embedded video appears to no longer be working properly) 
-
-
-
 https://github.com/user-attachments/assets/a94b6217-c14e-4d83-930d-37559b328074
-
-
-
-London Calling on vinyl :)
-
+<br>
+<br>
 
 
 ### Project goal
