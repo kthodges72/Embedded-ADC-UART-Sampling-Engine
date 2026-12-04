@@ -10,9 +10,10 @@ The final project samples an analog audio signal passed through a (hardware-impl
 
 <br>
 <br>
-London Calling on vinyl :)
+Here is a video on the end result (showing the PuTTY output)
 <br>
 https://github.com/user-attachments/assets/1f93b5c5-ecfb-4eed-8d91-532c374ba76a
+London Calling on vinyl :)
 <br>
 <br>
 
