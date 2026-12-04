@@ -10,8 +10,9 @@ The final project samples an analog audio signal passed through a (hardware-impl
 
 <br>
 <br>
-(Edit: This embedded video appears to no longer be working properly) 
-https://github.com/user-attachments/assets/a94b6217-c14e-4d83-930d-37559b328074
+London Calling on vinyl :)
+<br>
+https://github.com/user-attachments/assets/1f93b5c5-ecfb-4eed-8d91-532c374ba76a
 <br>
 <br>
 
