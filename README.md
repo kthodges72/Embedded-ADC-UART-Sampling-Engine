@@ -5,13 +5,19 @@ This repository contains my personal STM32 embedded systems project.
 ### Project Overview
 The final project samples an analog audio signal passed through a (hardware-implemented) low-pass filter. The sampling is done by the STM32's ADC peripheral, triggered by a software timer interrupt at a set sample rate of 20kHz. The samples are processed in real time using an (software-implemented) envelope smoothing filter. The display is updated by a second software timer interrupt at a set rate of 30Hz. Each update, the current processed sample value is taken, and compared to output an ASCII bar 'interval level.' This ASCII bar is pushed into a 256 byte circular buffer, which is being continuously drained and outputted through UART over DMA (coming out to 30 fps refresh rate). On the host side (e.g., PuTTY), this appears as a smooth ASCII volume bar, reflecting the live volume level near the microphone of the microphone-amp circuit.
 
+<img width="2400" height="1254" alt="LinkedIn thumbnail 1200x627@2x" src="https://github.com/user-attachments/assets/c3c60645-b900-4184-9f4f-1f5ddda3ce57" />
 
 
-London Calling on vinyl :)
+
+(Edit: This embedded video appears to no longer be working properly) 
 
 
 
 https://github.com/user-attachments/assets/a94b6217-c14e-4d83-930d-37559b328074
+
+
+
+London Calling on vinyl :)
 
 
 
